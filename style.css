@@ -1,0 +1,262 @@
+/* CSS tambahan sederhana */
+
+body {
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+
+.sidebar {
+    min-height: calc(100vh - 56px);
+    border-right: 1px solid #dee2e6;
+}
+
+.konten {
+    padding: 25px;
+}
+
+.card-ringkasan {
+    border-left: 4px solid #4bc9e6;
+}
+
+.card-ringkasan.menipis {
+    border-left-color: #dc3545;
+}
+
+.card-ringkasan.transaksi {
+    border-left-color: #198754;
+}
+
+.ikon-ringkasan {
+    font-size: 2.5rem;
+    opacity: 0.35;
+}
+
+/* halaman login */
+.halaman-login {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(236, 118, 206, 0.35), rgba(203, 111, 183, 0.35)), url('img/ROARW.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.kotak-login .card {
+    background: rgba(30, 30, 30, 0.55);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.kotak-login .card .text-muted {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.kotak-login .form-control {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+}
+
+.kotak-login .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.kotak-login .form-label {
+    color: #fff;
+}
+
+/* ============================================= */
+/* ===== TAMBAHAN: Dashboard tampilan modern ==== */
+/* ============================================= */
+
+.sidebar {
+    background: #1a1d29;
+    border-right: none;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.75);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 4px 10px;
+    transition: 0.2s;
+}
+
+.sidebar .nav-link:hover {
+    background: rgba(255,255,255,0.08);
+    color: #f6f3f6;
+}
+
+.sidebar .nav-link.active {
+    background: #0d6efd;
+    color: #fffafe;
+}
+
+.card-ringkasan {
+    border: none;
+    border-radius: 14px;
+    color: #f8f6f7;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    background: linear-gradient(135deg, #2b7de9, #a5bfe8);
+}
+
+.card-ringkasan.menipis {
+    background: linear-gradient(135deg, #a4555c, #ce989d);
+}
+
+.card-ringkasan.transaksi {
+    background: linear-gradient(135deg, #3bdc79, #98e0bf);
+}
+
+.card-ringkasan h3,
+.card-ringkasan .card-title {
+    color: #fffdff;
+}
+
+.ikon-ringkasan {
+    opacity: 0.5;
+    color: #f8f5f8;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.table thead {
+    background: #f8f9fb;
+}
+
+.table th {
+    font-weight: 600;
+    color: #555;
+    border-bottom: 2px solid #eee;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+    padding: 12px 16px;
+}
+
+.table tbody tr:hover {
+    background: #f8f9fb;
+}
+
+.badge {
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+/* ===== Wrapper app jadi kartu melayang ===== */
+.app-wrapper {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    margin: 20px auto;
+    max-width: 1500px;
+    overflow: hidden;
+
+}
+
+/* ===== Sidebar putih modern ===== */
+.sidebar {
+    background: #fff;
+    min-height: calc(100vh - 40px);
+    border-right: 1px solid #f0f0f0;
+}
+
+.sidebar-brand {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a1d29;
+}
+.sidebar-brand i { color: #0d6efd; margin-right: 8px; }
+
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f4f6f9;
+    padding: 10px 12px;
+    border-radius: 14px;
+}
+.sidebar-profile-avatar i { font-size: 2rem; color: #0d6efd; }
+.sidebar-profile-name { font-weight: 600; font-size: 0.9rem; color: #1a1d29; }
+.sidebar-profile-role { font-size: 0.75rem; color: #888; text-transform: capitalize; }
+
+.sidebar-menu .list-group-item {
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 4px;
+    color: #555;
+    padding: 10px 14px;
+    transition: 0.2s;
+}
+.sidebar-menu .list-group-item:hover { background: #f4f6f9; }
+.sidebar-menu .list-group-item.active { background: #0d6efd; color: #fff; }
+.sidebar-menu .list-group-item i { margin-right: 8px; }
+
+.sidebar-logout {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #dc3545;
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 10px 14px;
+}
+.sidebar-logout:hover { color: #a71d2a; }
+
+/* ===== Search & filter bar (dikecilin) ===== */
+.search-filter-bar .form-control,
+.search-filter-bar .form-select {
+    border-radius: 50px;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+}
+
+/* ===== Foto barang bulat (dikecilin) ===== */
+.foto-barang {
+    width: 36px; height: 30px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.foto-barang-kosong {
+    display: flex; align-items: center; justify-content: center;
+    background: #f4f6f9; color: #aaa;
+    font-size: 0.9rem;
+}
+
+/* ===== Badge stok rendah (dikecilin) ===== */
+.badge-stok {
+    background: #fdecea;
+    color: #dc3545;
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.72rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* ===== Tombol aksi ikon (dikecilin) ===== */
+.btn-icon {
+    width: 28px; height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 0.8rem;
+}
+
+/* ===== Tabel jadi lebih rapat ===== */
+.table td, .table th {
+    padding: 8px 12px;
+    font-size: 0.875rem;
+}
